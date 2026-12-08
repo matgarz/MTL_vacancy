@@ -1,0 +1,20 @@
+census_borough,population_2021,area_km2_2021,population_density_2021,median_household_income_2020,median_aftertax_income_2020,borough_key
+Arrondissement d'Ahuntsic-Cartierville,135336,24.16,5601.6556291390725,64000,56000,ahuntsiccartierville
+Arrondissement d'Anjou,43243,13.68,3161.0380116959063,68000,59600,anjou
+Arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce,170583,21.44,7956.296641791045,58800,52400,cotedesneigesnotredamedegrace
+Arrondissement de Lachine,46428,17.72,2620.090293453725,65000,56400,lachine
+Arrondissement de LaSalle,82235,16.27,5054.39459127228,64000,56800,lasalle
+Arrondissement du Plateau-Mont-Royal,105813,8.13,13015.129151291512,59600,51600,plateaumontroyal
+Arrondissement du Sud-Ouest,84553,15.68,5392.410714285715,65500,56800,sudouest
+Arrondissement de L'Île-Bizard–Sainte-Geneviève,18885,23.6,800.2118644067796,97000,82000,lilebizardsaintegenevieve
+Arrondissement de Mercier–Hochelaga-Maisonneuve,140627,25.41,5534.317197953562,61600,53600,mercierhochelagamaisonneuve
+Arrondissement de Montréal-Nord,88471,11.05,8006.425339366515,56400,50800,montrealnord
+Arrondissement d'Outremont,24629,3.85,6397.142857142857,103000,86000,outremont
+Arrondissement de Pierrefonds-Roxboro,70382,27.06,2600.960827790096,86000,74500,pierrefondsroxboro
+Arrondissement de Rivière-des-Prairies–Pointe-aux-Trembles,107941,42.28,2553.003784295175,76000,66000,rivieredesprairiespointeauxtrembles
+Arrondissement de Rosemont–La Petite-Patrie,141813,15.85,8947.192429022081,60800,52800,rosemontlapetitepatrie
+Arrondissement de Saint-Laurent,102104,42.77,2387.280804302081,75000,66000,saintlaurent
+Arrondissement de Saint-Léonard,79495,13.49,5892.88361749444,66000,59200,saintleonard
+Arrondissement de Verdun,70377,9.715,7244.158517756047,71000,60800,verdun
+Arrondissement de Ville-Marie,104944,16.52,6352.542372881356,53600,47200,villemarie
+Arrondissement de Villeray–Saint-Michel–Parc-Extension,145090,16.49,8798.665858095817,57200,51200,villeraysaintmichelparcextension
