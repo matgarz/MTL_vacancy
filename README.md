@@ -12,8 +12,8 @@ Team Members
 6. Chelsea Souleles
 
 LLMs Used 
-Google Gemini
-Deepseek
+1. Google Gemini
+2. Deepseek
 
 Github Repository Link:
 https://github.com/matgarz/MTL_vacancy
