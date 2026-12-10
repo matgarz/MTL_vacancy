@@ -21,7 +21,7 @@ jobs:
           DATE=$(date +'%Y-%m-%d')
           MSG=$(git log -1 --pretty=%s | sed 's/|/-/g')
           AUTHOR="${{ github.actor }}"
-          echo "| `$SHORT_SHA` | $DATE | $MSG | @$AUTHOR | Done |" >> IMPROVEMENTS.md
+          echo "| \`$SHORT_SHA\` | $DATE | $MSG | @$AUTHOR | Done |" >> IMPROVEMENTS.md
 
       - name: Commit and push updated table
         run: |
