@@ -1,0 +1,4 @@
+Data preparation step,Baseline score,New score,Delta (New - Baseline),"LOOCV check (train, baseline 0.0357)"
+Cleaning,0.0323,0.0323,0.0,0.0357
+Transformation,0.0323,0.0241,-0.0083,0.037
+Feature selection,0.0323,0.0213,-0.0111,0.0374

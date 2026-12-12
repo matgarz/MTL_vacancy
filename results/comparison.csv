@@ -1,0 +1,6 @@
+Model,Test RMSE
+"Baseline (Ridge, raw data)",0.0323
+Final model (Ridge),0.0213
+Gemini direct prediction,0.0378
+DeepSeek direct prediction,0.0346
+Reference: predict training mean,0.0212
